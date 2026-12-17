@@ -1,0 +1,10 @@
+{
+  "name": "Portal de Belas: proposta em demonstração",
+  "short_name": "Belas",
+  "lang": "pt-AO",
+  "start_url": "/portal-municipe-belas/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1b2fb4",
+  "icons": [{ "src": "/portal-municipe-belas/img/icone-512.png", "sizes": "512x512", "type": "image/png" }]
+}
