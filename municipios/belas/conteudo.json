@@ -1,0 +1,1218 @@
+{
+ "servicos": [
+  {
+   "id": "atestado-residencia",
+   "nome": "Atestado de residência",
+   "categoria": "Documentos",
+   "descricao": "Comprova que vive no município. Costuma ser pedido por bancos, escolas e empregadores.",
+   "documentos": "Cópia do Bilhete de Identidade\nDeclaração da comissão de moradores",
+   "palavras": "atestado residencia morada comprovativo moro vivo banco",
+   "campos": [
+    [
+     "finalidade",
+     "Para que precisa do atestado?",
+     "texto",
+     true
+    ],
+    [
+     "morada",
+     "Morada completa",
+     "texto",
+     true
+    ],
+    [
+     "anos",
+     "Há quantos anos vive aqui?",
+     "numero",
+     false
+    ]
+   ],
+   "area": "Balcão de atendimento geral",
+   "prazo_dias": 5,
+   "modelo": "ATESTADO DE RESIDÊNCIA\n\nA Administração Municipal de {municipio} atesta, para os devidos efeitos, que {nome}, portador(a) do Bilhete de Identidade n.º {bi}, reside neste município, em {morada}.\n\nO presente atestado destina-se a: {finalidade}.\n\nPor ser verdade e ter sido pedido, passa-se o presente atestado, que vai assinado e autenticado."
+  },
+  {
+   "id": "agregado-familiar",
+   "nome": "Declaração de agregado familiar",
+   "categoria": "Documentos",
+   "descricao": "Indica as pessoas que vivem consigo na mesma casa.",
+   "documentos": "Cópia do Bilhete de Identidade do requerente\nCédulas ou Bilhetes de Identidade dos restantes membros",
+   "palavras": "agregado familiar familia filhos composicao",
+   "campos": [
+    [
+     "morada",
+     "Morada completa",
+     "texto",
+     true
+    ],
+    [
+     "membros",
+     "Nome, idade e parentesco de cada pessoa",
+     "area",
+     true
+    ]
+   ],
+   "area": "Balcão de atendimento geral",
+   "prazo_dias": 5,
+   "modelo": "DECLARAÇÃO DE AGREGADO FAMILIAR\n\nA Administração Municipal de {municipio} declara que {nome}, portador(a) do Bilhete de Identidade n.º {bi}, residente em {morada}, tem o seguinte agregado familiar:\n\n{membros}\n\nPor ser verdade, passa-se a presente declaração."
+  },
+  {
+   "id": "insuficiencia-economica",
+   "nome": "Declaração de insuficiência económica",
+   "categoria": "Documentos",
+   "descricao": "Para quem não consegue suportar certas despesas e precisa de apoio ou isenção.",
+   "documentos": "Cópia do Bilhete de Identidade\nDeclaração da comissão de moradores ou do soba",
+   "palavras": "pobreza insuficiencia economica apoio social isencao carencia",
+   "campos": [
+    [
+     "finalidade",
+     "Para que precisa da declaração?",
+     "texto",
+     true
+    ],
+    [
+     "situacao",
+     "Descreva a sua situação",
+     "area",
+     true
+    ]
+   ],
+   "area": "Acção social",
+   "prazo_dias": 7,
+   "modelo": "DECLARAÇÃO DE INSUFICIÊNCIA ECONÓMICA\n\nA Administração Municipal de {municipio} declara que {nome}, portador(a) do Bilhete de Identidade n.º {bi}, residente no bairro {bairro}, se encontra em situação de insuficiência económica.\n\nA presente declaração destina-se a: {finalidade}."
+  },
+  {
+   "id": "voltar-escola",
+   "nome": "Voltar à escola",
+   "categoria": "Juventude",
+   "area": "Juventude e desporto",
+   "descricao": "Deixou de estudar ou nunca conseguiu vaga? Diga-nos em que classe ficou. A administração procura uma vaga perto de si, de dia ou à noite.",
+   "documentos": "Cédula ou Bilhete de Identidade\nCertificado ou declaração da última classe, se tiver",
+   "palavras": "escola estudar voltar vaga matricula classe explicacao abandonar alfabetizacao noite",
+   "campos": [
+    [
+     "idade",
+     "Idade",
+     "numero",
+     true
+    ],
+    [
+     "classe",
+     "Última classe que fez",
+     "opcoes",
+     true,
+     [
+      "Nunca estudei",
+      "1.ª à 6.ª classe",
+      "7.ª à 9.ª classe",
+      "10.ª à 12.ª classe"
+     ]
+    ],
+    [
+     "horario",
+     "Quando pode estudar?",
+     "opcoes",
+     true,
+     [
+      "De manhã",
+      "De tarde",
+      "À noite"
+     ]
+    ],
+    [
+     "motivo",
+     "Porque parou?",
+     "area",
+     false
+    ]
+   ],
+   "modelo": "DECLARAÇÃO DE ENCAMINHAMENTO ESCOLAR\n\nA Administração Municipal de {municipio} encaminha {nome}, Bilhete de Identidade n.º {bi}, com {idade} anos, para matrícula.\n\nÚltima classe concluída: {classe}\nHorário pretendido: {horario}",
+   "prazo_dias": 15
+  },
+  {
+   "id": "grupo-juvenil",
+   "nome": "Registar um grupo ou associação juvenil",
+   "categoria": "Juventude",
+   "area": "Juventude e desporto",
+   "descricao": "Para grupos de dança, teatro, desporto, música, estudo ou de bairro que querem ser reconhecidos e usar os espaços do município.",
+   "documentos": "Lista dos membros fundadores\nCópia do Bilhete de Identidade do responsável",
+   "palavras": "associacao grupo juvenil jovens danca teatro desporto musica clube equipa registar",
+   "campos": [
+    [
+     "grupo",
+     "Nome do grupo",
+     "texto",
+     true
+    ],
+    [
+     "tipo",
+     "O que fazem?",
+     "opcoes",
+     true,
+     [
+      "Desporto",
+      "Dança e teatro",
+      "Música",
+      "Estudo e explicações",
+      "Ambiente",
+      "Solidariedade",
+      "Outro"
+     ]
+    ],
+    [
+     "membros",
+     "Quantos são?",
+     "numero",
+     true
+    ],
+    [
+     "bairro_grupo",
+     "Em que bairro?",
+     "texto",
+     true
+    ],
+    [
+     "plano",
+     "O que querem fazer este ano?",
+     "area",
+     true
+    ]
+   ],
+   "modelo": "CERTIFICADO DE REGISTO DE GRUPO JUVENIL\n\nA Administração Municipal de {municipio} certifica que o grupo «{grupo}», do bairro {bairro_grupo}, com {membros} membros, está registado no município na área de {tipo}.\n\nResponsável: {nome}, Bilhete de Identidade n.º {bi}.",
+   "prazo_dias": 10
+  },
+  {
+   "id": "alvara-comercial",
+   "nome": "Alvará Comercial Único",
+   "categoria": "Negócios",
+   "descricao": "Licença para abrir uma loja, um armazém ou outro estabelecimento comercial.",
+   "documentos": "Cópia do Bilhete de Identidade do responsável\nNIF\nRegisto comercial, se for empresa\nContrato de arrendamento ou título do espaço",
+   "palavras": "alvara comercial loja abrir negocio licenca comercio armazem cantina empresa licenciamento estabelecimento",
+   "taxa": "De 148 398 a 740 798 Kz, conforme a área",
+   "campos": [
+    [
+     "estabelecimento",
+     "Nome do estabelecimento",
+     "texto",
+     true
+    ],
+    [
+     "actividade",
+     "O que vende ou que serviço presta?",
+     "texto",
+     true
+    ],
+    [
+     "area_m2",
+     "Área em metros quadrados",
+     "numero",
+     true
+    ],
+    [
+     "morada",
+     "Morada do estabelecimento",
+     "texto",
+     true
+    ],
+    [
+     "nif",
+     "NIF",
+     "texto",
+     false
+    ]
+   ],
+   "area": "Comércio e licenciamento",
+   "prazo_dias": 15,
+   "modelo": "ALVARÁ COMERCIAL ÚNICO\n\nA Administração Municipal de {municipio} licencia o estabelecimento «{estabelecimento}», sito em {morada}, com a área de {area_m2} m², para o exercício da actividade de: {actividade}.\n\nTitular: {nome}, Bilhete de Identidade n.º {bi}, NIF {nif}.\n\nO presente alvará deve estar afixado em local visível."
+  },
+  {
+   "id": "regularizar-negocio",
+   "nome": "Regularizar um negócio sem licença",
+   "categoria": "Negócios",
+   "descricao": "Já tem o negócio aberto mas falta a licença? Comece aqui. A administração diz-lhe o que falta e acompanha o processo.",
+   "documentos": "Cópia do Bilhete de Identidade do responsável\nFotografia da fachada\nContrato de arrendamento ou título do espaço, se tiver",
+   "palavras": "regularizar ilegal sem licenca legalizar informal irregular multa fechado encerrado",
+   "taxa": "Depende do tipo de actividade e da área",
+   "campos": [
+    [
+     "estabelecimento",
+     "Nome por que o negócio é conhecido",
+     "texto",
+     true
+    ],
+    [
+     "actividade",
+     "O que vende ou que serviço presta?",
+     "texto",
+     true
+    ],
+    [
+     "inicio",
+     "Desde quando funciona?",
+     "texto",
+     false
+    ],
+    [
+     "area_m2",
+     "Área aproximada em metros quadrados",
+     "numero",
+     true
+    ],
+    [
+     "morada",
+     "Onde fica?",
+     "texto",
+     true
+    ],
+    [
+     "em_falta",
+     "Que documentos já tem?",
+     "area",
+     false
+    ]
+   ],
+   "area": "Comércio e licenciamento",
+   "prazo_dias": 30,
+   "modelo": "TERMO DE REGULARIZAÇÃO\n\nA Administração Municipal de {municipio} declara que o estabelecimento «{estabelecimento}», sito em {morada}, que exerce a actividade de {actividade}, concluiu o processo de regularização.\n\nTitular: {nome}, Bilhete de Identidade n.º {bi}."
+  },
+  {
+   "id": "cartao-vendedor",
+   "nome": "Cartão de vendedor e lugar no mercado",
+   "categoria": "Negócios",
+   "descricao": "Para zungueiras, vendedores ambulantes e quem quer bancada num mercado do município.",
+   "documentos": "Cópia do Bilhete de Identidade\nUma fotografia tipo passe",
+   "palavras": "vendedor ambulante zungueira praca mercado bancada vender rua cartao",
+   "campos": [
+    [
+     "produtos",
+     "O que vende?",
+     "texto",
+     true
+    ],
+    [
+     "local",
+     "Onde vende?",
+     "texto",
+     true
+    ],
+    [
+     "tipo",
+     "Tipo de venda",
+     "opcoes",
+     true,
+     [
+      "Bancada no mercado",
+      "Venda ambulante",
+      "Roulotte ou quiosque"
+     ]
+    ]
+   ],
+   "area": "Comércio e licenciamento",
+   "prazo_dias": 5,
+   "modelo": "CARTÃO DE VENDEDOR\n\nTitular: {nome}\nBilhete de Identidade: {bi}\nProdutos: {produtos}\nLocal de venda: {local}\nTipo: {tipo}\n\nA Administração Municipal de {municipio} autoriza o titular a vender no local indicado."
+  },
+  {
+   "id": "mototaxi",
+   "nome": "Licença de mototáxi",
+   "categoria": "Negócios",
+   "descricao": "Para transportar passageiros de mota de forma legal. O Decreto Presidencial n.º 123/22 entrega o licenciamento à administração local.",
+   "documentos": "Cópia do Bilhete de Identidade\nCarta de condução\nDocumentos da mota\nSeguro",
+   "palavras": "mototaxi mota kupapata motorizada transporte passageiros",
+   "campos": [
+    [
+     "matricula",
+     "Matrícula da mota",
+     "texto",
+     true
+    ],
+    [
+     "marca",
+     "Marca e modelo",
+     "texto",
+     true
+    ],
+    [
+     "paragem",
+     "Paragem ou zona onde trabalha",
+     "texto",
+     true
+    ]
+   ],
+   "area": "Comércio e licenciamento",
+   "prazo_dias": 10,
+   "modelo": "LICENÇA DE MOTOTÁXI\n\nA Administração Municipal de {municipio} autoriza {nome}, Bilhete de Identidade n.º {bi}, a transportar passageiros com a mota {marca}, matrícula {matricula}, na zona de {paragem}."
+  },
+  {
+   "id": "publicidade",
+   "nome": "Licença de publicidade",
+   "categoria": "Negócios",
+   "descricao": "Para colocar letreiros, painéis ou faixas em espaço visível da via pública.",
+   "documentos": "Cópia do Bilhete de Identidade ou NIF da empresa\nImagem do anúncio\nFotografia do local",
+   "palavras": "publicidade letreiro painel outdoor faixa anuncio cartaz",
+   "campos": [
+    [
+     "tipo",
+     "Tipo de publicidade",
+     "opcoes",
+     true,
+     [
+      "Letreiro de fachada",
+      "Painel",
+      "Faixa",
+      "Outro"
+     ]
+    ],
+    [
+     "medidas",
+     "Medidas aproximadas",
+     "texto",
+     true
+    ],
+    [
+     "local",
+     "Local de colocação",
+     "texto",
+     true
+    ]
+   ],
+   "area": "Comércio e licenciamento",
+   "prazo_dias": 10,
+   "modelo": "LICENÇA DE PUBLICIDADE\n\nA Administração Municipal de {municipio} autoriza {nome} a colocar publicidade do tipo «{tipo}», com {medidas}, em {local}."
+  },
+  {
+   "id": "verificar-terreno",
+   "nome": "Verificar um terreno antes de comprar",
+   "categoria": "Terra e construção",
+   "area": "Terras e construção",
+   "descricao": "Querem vender-lhe um terreno? Diga onde é e envie os papéis antes de pagar. A administração informa se está em zona reservada, se tem dono registado ou se já há um processo.",
+   "documentos": "Fotografia dos documentos que lhe mostraram\nNome de quem está a vender\nCroqui ou fotografia do mapa",
+   "palavras": "terreno comprar burla burlado lote verificar dono vendedor enganado reserva zona croqui",
+   "campos": [
+    [
+     "local",
+     "Onde fica o terreno?",
+     "texto",
+     true
+    ],
+    [
+     "coordenadas",
+     "Coordenadas, se souber",
+     "texto",
+     false
+    ],
+    [
+     "area_m2",
+     "Área em metros quadrados",
+     "numero",
+     true
+    ],
+    [
+     "vendedor",
+     "Nome de quem vende",
+     "texto",
+     true
+    ],
+    [
+     "preco",
+     "Quanto pedem, em kwanzas?",
+     "numero",
+     false
+    ]
+   ],
+   "modelo": "INFORMAÇÃO SOBRE TERRENO\n\nA pedido de {nome}, a Administração Municipal de {municipio} informa sobre o terreno de {area_m2} m² situado em {local}, apresentado por {vendedor}:\n\n________\n\nEsta informação não substitui a escritura nem o registo predial.",
+   "prazo_dias": 10
+  },
+  {
+   "id": "legalizar-terreno",
+   "nome": "Legalizar um terreno ou uma casa",
+   "categoria": "Terra e construção",
+   "area": "Terras e construção",
+   "descricao": "Já tem o terreno ou a casa e falta o papel? Comece aqui o processo.",
+   "documentos": "Cópia do Bilhete de Identidade\nDocumentos que tiver do terreno\nCroqui de localização\nDeclaração da comissão de moradores",
+   "palavras": "legalizar terreno casa titulo direito superficie documento regularizar propriedade",
+   "campos": [
+    [
+     "fim",
+     "O que existe no terreno?",
+     "opcoes",
+     true,
+     [
+      "Casa",
+      "Loja ou oficina",
+      "Lavra",
+      "Terreno vazio"
+     ]
+    ],
+    [
+     "local",
+     "Onde fica?",
+     "texto",
+     true
+    ],
+    [
+     "area_m2",
+     "Área em metros quadrados",
+     "numero",
+     true
+    ],
+    [
+     "desde",
+     "Desde que ano ocupa o terreno?",
+     "texto",
+     false
+    ]
+   ],
+   "modelo": "TERMO DE ENTRADA DE PROCESSO DE LEGALIZAÇÃO\n\nA Administração Municipal de {municipio} declara que {nome}, Bilhete de Identidade n.º {bi}, deu entrada ao processo de legalização do terreno de {area_m2} m² em {local}.\n\nO processo segue os trâmites da Lei de Terras.",
+   "prazo_dias": 60
+  },
+  {
+   "id": "licenca-construcao",
+   "nome": "Licença de construção",
+   "categoria": "Terra e construção",
+   "descricao": "Para construir, ampliar ou vedar. Peça antes de começar a obra.",
+   "documentos": "Cópia do Bilhete de Identidade\nTítulo ou documento do terreno\nProjecto ou desenho da obra",
+   "palavras": "construcao construir obra casa ampliar muro vedacao projecto",
+   "campos": [
+    [
+     "obra",
+     "Que obra quer fazer?",
+     "area",
+     true
+    ],
+    [
+     "local",
+     "Localização da obra",
+     "texto",
+     true
+    ],
+    [
+     "area_m2",
+     "Área de construção em metros quadrados",
+     "numero",
+     true
+    ]
+   ],
+   "area": "Terras e construção",
+   "prazo_dias": 30,
+   "modelo": "LICENÇA DE CONSTRUÇÃO\n\nA Administração Municipal de {municipio} autoriza {nome}, Bilhete de Identidade n.º {bi}, a executar a seguinte obra: {obra}.\n\nLocal: {local}\nÁrea: {area_m2} m²"
+  },
+  {
+   "id": "recolha-entulho",
+   "nome": "Recolha de entulho e móveis velhos",
+   "categoria": "Casa e bairro",
+   "area": "Balcão de atendimento geral",
+   "descricao": "Vai deitar fora móveis, electrodomésticos ou restos de obra? Peça a recolha em vez de deixar na rua.",
+   "documentos": "Fotografia do que é para recolher",
+   "palavras": "lixo entulho moveis velhos monos recolha obra deitar fora electrodomestico contentor",
+   "campos": [
+    [
+     "o_que",
+     "O que é para recolher?",
+     "area",
+     true
+    ],
+    [
+     "morada",
+     "Morada e ponto de referência",
+     "texto",
+     true
+    ],
+    [
+     "dia",
+     "Dia preferido",
+     "data",
+     true
+    ]
+   ],
+   "modelo": "",
+   "prazo_dias": 5
+  },
+  {
+   "id": "poda-arvore",
+   "nome": "Poda ou corte de árvore",
+   "categoria": "Casa e bairro",
+   "area": "Balcão de atendimento geral",
+   "descricao": "Para árvores em risco de cair ou que tapam candeeiros e cabos.",
+   "documentos": "Fotografia da árvore",
+   "palavras": "arvore poda cortar ramos cair perigo cabos",
+   "campos": [
+    [
+     "motivo",
+     "O que se passa?",
+     "area",
+     true
+    ],
+    [
+     "local",
+     "Onde está a árvore?",
+     "texto",
+     true
+    ]
+   ],
+   "modelo": "",
+   "prazo_dias": 15
+  },
+  {
+   "id": "apoio-social",
+   "nome": "Pedir apoio social",
+   "categoria": "Casa e bairro",
+   "area": "Acção social",
+   "descricao": "Para famílias que perderam a casa, idosos sozinhos, pessoas com deficiência ou quem está sem meios.",
+   "documentos": "Cópia do Bilhete de Identidade, se tiver\nFotografias, se a casa foi atingida pela chuva ou pelo fogo",
+   "palavras": "apoio social ajuda fome idoso deficiencia cheia chuva incendio casa perdi cesta basica",
+   "campos": [
+    [
+     "situacao",
+     "O que aconteceu?",
+     "area",
+     true
+    ],
+    [
+     "pessoas",
+     "Quantas pessoas vivem consigo?",
+     "numero",
+     true
+    ],
+    [
+     "morada",
+     "Onde vive agora?",
+     "texto",
+     true
+    ]
+   ],
+   "modelo": "",
+   "prazo_dias": 3
+  },
+  {
+   "id": "licenca-evento",
+   "nome": "Licença para evento",
+   "categoria": "Eventos e espaço público",
+   "descricao": "Para festas, espectáculos, actividades desportivas e outros eventos em espaço público.",
+   "documentos": "Cópia do Bilhete de Identidade do organizador\nPrograma do evento",
+   "palavras": "evento festa espectaculo concerto musica actividade desporto obito",
+   "campos": [
+    [
+     "evento",
+     "Que evento vai organizar?",
+     "texto",
+     true
+    ],
+    [
+     "data",
+     "Data do evento",
+     "data",
+     true
+    ],
+    [
+     "local",
+     "Local",
+     "texto",
+     true
+    ],
+    [
+     "pessoas",
+     "Quantas pessoas espera?",
+     "numero",
+     true
+    ]
+   ],
+   "area": "Balcão de atendimento geral",
+   "prazo_dias": 7,
+   "modelo": "LICENÇA PARA EVENTO\n\nA Administração Municipal de {municipio} autoriza a realização do evento «{evento}», no dia {data}, em {local}, com {pessoas} pessoas previstas.\n\nResponsável: {nome}, Bilhete de Identidade n.º {bi}."
+  },
+  {
+   "id": "filmagem",
+   "nome": "Filmar ou fotografar na rua",
+   "categoria": "Eventos e espaço público",
+   "area": "Juventude e desporto",
+   "descricao": "Videoclipes, filmes e sessões fotográficas em ruas, praias e miradouros do município.",
+   "documentos": "Cópia do Bilhete de Identidade\nResumo do que vai filmar",
+   "palavras": "filmar videoclipe video fotografia filme gravar musica clip drone",
+   "campos": [
+    [
+     "projecto",
+     "O que vai filmar?",
+     "texto",
+     true
+    ],
+    [
+     "local",
+     "Onde?",
+     "texto",
+     true
+    ],
+    [
+     "data",
+     "Em que dia?",
+     "data",
+     true
+    ],
+    [
+     "equipa",
+     "Quantas pessoas tem a equipa?",
+     "numero",
+     true
+    ]
+   ],
+   "modelo": "AUTORIZAÇÃO DE FILMAGEM\n\nA Administração Municipal de {municipio} autoriza {nome} a filmar «{projecto}» em {local}, no dia {data}, com uma equipa de {equipa} pessoas.",
+   "prazo_dias": 5
+  },
+  {
+   "id": "ocupacao-via",
+   "nome": "Ocupação da via pública",
+   "categoria": "Eventos e espaço público",
+   "descricao": "Para ocupar temporariamente um passeio, uma rua ou uma praça, com esplanada, materiais de obra ou tendas.",
+   "documentos": "Cópia do Bilhete de Identidade\nCroqui ou fotografia do local",
+   "palavras": "ocupacao via publica passeio rua esplanada tenda",
+   "campos": [
+    [
+     "motivo",
+     "Motivo da ocupação",
+     "texto",
+     true
+    ],
+    [
+     "local",
+     "Local",
+     "texto",
+     true
+    ],
+    [
+     "periodo",
+     "De que dia a que dia?",
+     "texto",
+     true
+    ]
+   ],
+   "area": "Balcão de atendimento geral",
+   "prazo_dias": 7,
+   "modelo": "LICENÇA DE OCUPAÇÃO DA VIA PÚBLICA\n\nA Administração Municipal de {municipio} autoriza {nome}, Bilhete de Identidade n.º {bi}, a ocupar a via pública em {local}, no período de {periodo}.\n\nMotivo: {motivo}."
+  },
+  {
+   "id": "enterramento",
+   "nome": "Autorização de enterramento",
+   "categoria": "Documentos",
+   "descricao": "Para marcar um enterro num cemitério municipal. Estes pedidos têm prioridade.",
+   "documentos": "Certidão ou boletim de óbito\nCópia do Bilhete de Identidade de quem pede",
+   "palavras": "enterro enterramento funeral cemiterio falecimento morte obito campa",
+   "campos": [
+    [
+     "falecido",
+     "Nome da pessoa falecida",
+     "texto",
+     true
+    ],
+    [
+     "data",
+     "Data pretendida para o enterro",
+     "data",
+     true
+    ],
+    [
+     "cemiterio",
+     "Cemitério",
+     "texto",
+     true
+    ],
+    [
+     "parentesco",
+     "Qual é o seu parentesco?",
+     "texto",
+     true
+    ]
+   ],
+   "area": "Balcão de atendimento geral",
+   "prazo_dias": 1,
+   "modelo": "AUTORIZAÇÃO DE ENTERRAMENTO\n\nA Administração Municipal de {municipio} autoriza o enterramento de {falecido}, no dia {data}, no cemitério {cemiterio}.\n\nRequerente: {nome}, Bilhete de Identidade n.º {bi}."
+  }
+ ],
+ "noticias": [
+  {
+   "titulo": "Seis obras arrancam na Barra do Cuanza, com hospital e campo de jogos",
+   "categoria": "Obras",
+   "data": "2026-11-13",
+   "foto": "/img/barra-cuanza.webp",
+   "legenda": "Rio Cuanza",
+   "fonte": "https://www.facebook.com/belas.gov.ao",
+   "resumo": "Hospital, posto de saúde do Sossego, quadra polidesportiva, administração comunal e mercado dos Ramiros.",
+   "corpo": "O governador de Luanda, Luís Nunes, esteve em Belas a 13 de Novembro com o administrador municipal, Wilson Morais. A visita terminou com a entrega de seis obras aos empreiteiros, no âmbito do Programa Especial de Luanda.\n\nSão elas: a reabilitação do Hospital de Referência da Barra do Cuanza; a reabilitação de um posto de saúde no bairro Sossego; a reabilitação e ampliação da Administração Comunal da Barra do Cuanza; a casa protocolar da comuna; uma quadra polidesportiva na sede da comuna; e a reabilitação do Mercado Comunitário dos Ramiros."
+  },
+  {
+   "titulo": "Escola n.º 5019 reabre maior, com biblioteca e sala de informática",
+   "categoria": "Educação",
+   "data": "2026-11-13",
+   "foto": "/img/escola.webp",
+   "legenda": "Estudantes em Angola. Fotografia ilustrativa.",
+   "fonte": "https://www.facebook.com/belas.gov.ao",
+   "resumo": "A antiga escola 2030, nos Ramiros, ganhou salas novas, refeitório e campo de jogos.",
+   "corpo": "A Escola Primária n.º 5019, antiga 2030, foi inaugurada a 13 de Novembro na comuna de Ramiros, depois de obras de ampliação e requalificação.\n\nTem agora novas salas de aula, gabinetes, biblioteca, sala de informática, refeitório, instalações sanitárias, muro de vedação, campo de jogos e áreas verdes. A administração espera reduzir as turmas sobrelotadas e receber mais crianças."
+  },
+  {
+   "titulo": "Estudantes de Belas jogam no Campeonato Escolar Solidário",
+   "categoria": "Juventude",
+   "data": "2026-11-12",
+   "foto": "/img/jovem-remate.webp",
+   "legenda": "Jovem a rematar, em Luanda",
+   "fonte": "https://www.facebook.com/belas.gov.ao",
+   "resumo": "A prova juntou estudantes no Colégio Filipe Mendonça, por iniciativa da Associação dos Estudantes pela Solidariedade.",
+   "corpo": "O município de Belas participou a 11 de Novembro no Campeonato Escolar Solidário, organizado pela Associação dos Estudantes pela Solidariedade (ANES), no Colégio Filipe Mendonça.\n\nO director municipal de Tempos Livres, Juventude e Desporto, Evandro de Melo, acompanhou os jogos e reafirmou a aposta no desporto escolar."
+  },
+  {
+   "titulo": "Belas prepara a abertura do ano agrícola",
+   "categoria": "Economia",
+   "data": "2026-11-12",
+   "foto": "/img/horticolas.webp",
+   "legenda": "Cultivo de hortícolas. Fotografia ilustrativa.",
+   "fonte": "https://www.facebook.com/belas.gov.ao",
+   "resumo": "O município foi escolhido para receber a abertura do ano agrícola 2026/2027, marcada para 14 e 15 de Novembro.",
+   "corpo": "A administração anunciou que Belas recebe a abertura oficial do Ano Agrícola 2026/2027, a 14 e 15 de Novembro, com uma feira agrícola.\n\nO vice-governador para a Área Económica e Financeira visitou o local a 10 de Novembro para ver a preparação."
+  },
+  {
+   "titulo": "Fiscalização reforça a organização do comércio de rua",
+   "categoria": "Comércio",
+   "data": "2026-11-12",
+   "foto": "/img/mercado.webp",
+   "legenda": "Dia de mercado em Angola",
+   "fonte": "https://www.facebook.com/belas.gov.ao",
+   "resumo": "O Programa de Reordenamento do Comércio continua nos bairros. Quem vende na rua pode pedir aqui o cartão e o lugar.",
+   "corpo": "No âmbito do Programa de Reordenamento do Comércio, os agentes de fiscalização mantêm acções permanentes para organizar a venda no espaço público.\n\nSe vende na rua ou quer uma bancada, peça o cartão de vendedor neste portal. É mais simples tratar antes de ser notificado."
+  },
+  {
+   "titulo": "Sistema do Bita passa de metade e vai trazer água a Belas",
+   "categoria": "Água",
+   "data": "2026-09-15",
+   "foto": "/img/agua.webp",
+   "legenda": "Estação de tratamento de água. Fotografia ilustrativa.",
+   "fonte": "https://jornal24horas.ao/sociedade/projecto-bita-avanca-para-reforcar-o-abastecimento-de-agua-a-cerca-de-4-milhoes-de-cidadaos/",
+   "resumo": "Cabolombo, Ramiros, Quenguela, Vila Verde, Zona Verde e Morro dos Veados estão na área servida.",
+   "corpo": "O Ministério da Energia e Águas indicou em Setembro uma execução física de cerca de 52% nos 13 lotes do Sistema de Abastecimento de Água do Bita.\n\nO projecto prevê uma estação de tratamento com 295 200 metros cúbicos por dia, cerca de 3 500 quilómetros de rede e 170 mil ligações às casas. Reforça também os centros de distribuição de Cabolombo e dos Ramiros.\n\nO ministério previa acabar a obra física em Dezembro de 2026 e começar os testes em Janeiro de 2027."
+  },
+  {
+   "titulo": "32,5 quilómetros de ruas vão ser arranjados em sete zonas",
+   "categoria": "Obras",
+   "data": "2026-08-04",
+   "foto": "/img/estrada.webp",
+   "legenda": "Estrada e ponte do Cuanza",
+   "fonte": "https://www.verangola.net/va/en/082026/Society/49718/Belas-and-Kilamba-will-benefit-from-redevelopment-works.htm",
+   "resumo": "O programa inclui a Rua Praça da Macuia, a Rua 23 de Março, drenagem, água e electrificação.",
+   "corpo": "O governador de Luanda apresentou em Belas o Programa Integrado de Intervenção de Luanda. São 32,5 quilómetros de infra-estruturas em sete zonas do município.\n\nO programa tem quatro frentes: ruas, saneamento e drenagem das chuvas, rede de água e electrificação das zonas cinzentas. Estão previstas sete vias, com destaque para a Rua Praça da Macuia, com 4,6 quilómetros, e a Rua 23 de Março, com 4.\n\nNa electrificação, a Zona Verde estava em 66% e os Ramiros em 26%, em Agosto."
+  }
+ ],
+ "eventos": [
+  {
+   "titulo": "Natal",
+   "tipo": "Feriado",
+   "data": "2026-12-25",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Ano Novo",
+   "tipo": "Feriado",
+   "data": "2027-01-01",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Início da Luta Armada de Libertação Nacional",
+   "tipo": "Feriado",
+   "data": "2027-02-04",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Carnaval",
+   "tipo": "Feriado",
+   "data": "2027-02-09",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Dia Internacional da Mulher",
+   "tipo": "Feriado",
+   "data": "2027-03-08",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Dia da Libertação da África Austral",
+   "tipo": "Feriado",
+   "data": "2027-03-23",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Sexta-feira Santa",
+   "tipo": "Feriado",
+   "data": "2027-03-26",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Dia da Paz e da Reconciliação Nacional",
+   "tipo": "Feriado",
+   "data": "2027-04-04",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Dia do Trabalhador",
+   "tipo": "Feriado",
+   "data": "2027-05-01",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Dia do Fundador da Nação e do Herói Nacional",
+   "tipo": "Feriado",
+   "data": "2027-09-17",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Dia dos Finados",
+   "tipo": "Feriado",
+   "data": "2027-11-02",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Dia da Independência Nacional",
+   "tipo": "Feriado",
+   "data": "2027-11-11",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Natal",
+   "tipo": "Feriado",
+   "data": "2027-12-25",
+   "descricao": "Feriado nacional. Os serviços municipais estão fechados.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Sociedade/47280/Calend%C3%A1rio-2026-traz-12-feriados-e-mais-de-20-poss%C3%ADveis-dias-de-descanso.htm"
+  },
+  {
+   "titulo": "Aniversário do município de Belas",
+   "tipo": "Município",
+   "data": "2027-03-31",
+   "descricao": "Belas foi criado a 31 de Março de 2011.",
+   "fonte": "https://pt.wikipedia.org/wiki/Belas_(Angola)"
+  }
+ ],
+ "obras": [
+  {
+   "titulo": "32,5 km de ruas, drenagem, água e luz",
+   "area": "Infra-estruturas",
+   "local": "Sete zonas do município",
+   "estado": "contratada",
+   "prazo": "por anunciar",
+   "financiador": "Governo Provincial de Luanda",
+   "numeros": "32,5 km|de infra-estruturas\n7|vias arranjadas\n66%|da electrificação da Zona Verde, em Agosto\n26%|da electrificação dos Ramiros, em Agosto",
+   "descricao": "Programa Integrado de Intervenção de Luanda. Arranja ruas, drena a água da chuva e leva luz às zonas que ainda não têm. A Rua Praça da Macuia e a Rua 23 de Março são as maiores.",
+   "foto": "/img/estrada.webp",
+   "fonte": "https://www.verangola.net/va/en/082026/Society/49718/Belas-and-Kilamba-will-benefit-from-redevelopment-works.htm",
+   "actualizado": "2026-08-04"
+  },
+  {
+   "titulo": "Hospital, quadra e mercado",
+   "area": "Serviços públicos",
+   "local": "Barra do Cuanza, Sossego e Ramiros",
+   "estado": "contratada",
+   "prazo": "por anunciar",
+   "financiador": "Programa Especial de Luanda",
+   "descricao": "Seis empreitadas entregues a 13 de Novembro de 2026: hospital da Barra do Cuanza, posto de saúde do Sossego, administração comunal, casa protocolar, quadra polidesportiva e mercado comunitário dos Ramiros.",
+   "foto": "/img/barra-cuanza.webp",
+   "fonte": "https://www.facebook.com/belas.gov.ao",
+   "actualizado": "2026-11-13"
+  },
+  {
+   "titulo": "Sistema de água do Bita",
+   "area": "Água",
+   "local": "Cabolombo, Ramiros, Quenguela, Vila Verde, Zona Verde e outros",
+   "estado": "em_curso",
+   "progresso": 52,
+   "prazo": "testes previstos para Janeiro de 2027",
+   "financiador": "Estado angolano",
+   "numeros": "170 mil|ligações às casas, em toda a área do projecto\n3 500 km|de rede",
+   "descricao": "Água tratada para Belas, Kilamba, Camama e Talatona. A percentagem é a indicada pelo Ministério da Energia e Águas em Setembro de 2026.",
+   "foto": "/img/agua.webp",
+   "fonte": "https://jornal24horas.ao/sociedade/projecto-bita-avanca-para-reforcar-o-abastecimento-de-agua-a-cerca-de-4-milhoes-de-cidadaos/",
+   "actualizado": "2026-09-15"
+  },
+  {
+   "titulo": "Projecto Habitacional Vitrona",
+   "area": "Habitação",
+   "local": "Bairro Vitrona",
+   "estado": "em_curso",
+   "prazo": "por anunciar",
+   "descricao": "Casas em construção. O governador de Luanda visitou a obra em Novembro de 2026.",
+   "fonte": "https://www.facebook.com/belas.gov.ao",
+   "actualizado": "2026-11-13"
+  }
+ ],
+ "documentos": [
+  {
+   "titulo": "Decreto Presidencial n.º 7/25",
+   "tipo": "Comércio",
+   "data": "2025-01-14",
+   "descricao": "Taxa única do licenciamento comercial e industrial.",
+   "fonte": "https://lex.ao/docs/presidente-da-republica/2025/decreto-presidencial-n-o-7-25-de-14-de-janeiro/"
+  },
+  {
+   "titulo": "Decreto Presidencial n.º 235/19",
+   "tipo": "Participação",
+   "data": "2019-07-22",
+   "descricao": "Regulamento do Orçamento Participativo a nível municipal.",
+   "fonte": "https://lex.ao/docs/presidente-da-republica/2019/decreto-presidencial-n-o-235-19-de-22-de-julho/"
+  },
+  {
+   "titulo": "Decreto Presidencial n.º 234/19",
+   "tipo": "Participação",
+   "data": "2019-07-22",
+   "descricao": "Fixa em 25 milhões de kwanzas por ano a verba do Orçamento dos Munícipes.",
+   "fonte": "https://lex.ao/docs/presidente-da-republica/2019/decreto-presidencial-n-o-234-19-de-22-de-julho/"
+  },
+  {
+   "titulo": "Decreto Presidencial n.º 150/26",
+   "tipo": "Comércio",
+   "data": "2026-08-18",
+   "descricao": "Taxas dos serviços do INAPEM para micro, pequenas e médias empresas.",
+   "fonte": "https://lex.ao/docs/presidente-da-republica/2026/decreto-presidencial-n-o-150-26-de-18-de-agosto/"
+  },
+  {
+   "titulo": "Decreto Presidencial n.º 123/22",
+   "tipo": "Transportes",
+   "data": "2022-05-30",
+   "descricao": "Regras da actividade de mototáxi. O licenciamento cabe à administração local.",
+   "fonte": "https://lex.ao/docs/presidente-da-republica/2022/decreto-presidencial-n-o-123-22-de-30-de-maio/"
+  },
+  {
+   "titulo": "Censo 2024: província de Luanda",
+   "tipo": "Estatística",
+   "data": "",
+   "descricao": "Resultados definitivos do INE, com quadros sobre Belas.",
+   "fonte": "https://censo2024.ine.gov.ao/LUANDA.pdf"
+  }
+ ],
+ "oportunidades": [
+  {
+   "titulo": "Cursos profissionais no INEFOP",
+   "tipo": "Formação",
+   "entidade": "INEFOP",
+   "local": "Centros em Luanda",
+   "descricao": "O instituto tem um catálogo de cursos e aceita manifestações de interesse na internet. Cada centro indica as datas e se há custos.",
+   "fonte": "https://pensarcursos.co.ao/inefop-luanda-formacao-profissional-catalogo-como-inscrever/"
+  },
+  {
+   "titulo": "Mecânica, AutoCAD e outros cursos técnicos",
+   "tipo": "Formação",
+   "entidade": "CINFOTEC",
+   "local": "Talatona, ao lado de Belas",
+   "descricao": "O centro tecnológico abre cursos curtos e longos ao longo do ano. As vagas são limitadas. Confirme as condições no centro.",
+   "fonte": "https://www.engineering10.com/AO/Luanda/397388550436229/CINFOTEC"
+  },
+  {
+   "titulo": "Certificação de micro, pequena e média empresa",
+   "tipo": "Apoio a negócios",
+   "entidade": "INAPEM",
+   "descricao": "O certificado dá acesso a incentivos fiscais e a apoios do Estado. Serve para quem já tem empresa ou quer formalizar o negócio.",
+   "fonte": "https://expansao.co.ao/empresas/detalhe/quase-metade-das-mpmes-certificadas-sao-do-comercio-71773.html"
+  },
+  {
+   "titulo": "Financiamento para pequenas empresas",
+   "tipo": "Crédito",
+   "entidade": "INAPEM e FACRA",
+   "descricao": "As duas entidades assinaram em Janeiro de 2026 um acordo para facilitar o acesso das pequenas empresas a financiamento.",
+   "fonte": "https://www.verangola.net/va/pt/012026/Industria/47553/INAPEM-e-FACRA-juntam-se-para-facilitar-acesso-de-empresas-a-financiamento.htm"
+  }
+ ],
+ "locais": [
+  {
+   "nome": "Miradouro da Lua",
+   "tipo": "Natureza",
+   "localidade": "Estrada Nacional 100",
+   "foto": "/img/miradouro.webp",
+   "legenda": "Miradouro da Lua",
+   "descricao": "As falésias que o vento e a chuva esculpiram.",
+   "corpo": "É o sítio turístico mais visitado de Angola, com cerca de 5 000 visitantes por mês. As camadas de cores são areias e argilas com milhões de anos.\n\nAtenção: em Abril de 2026 o miradouro fechou para obras de contenção da ravina, com um prazo de seis meses. Confirme se já reabriu antes de ir.",
+   "lat": -9.2217,
+   "lng": 13.0897,
+   "fonte": "https://www.verangola.net/va/pt/042026/Turismo/48632/",
+   "ordem": 1
+  },
+  {
+   "nome": "Barra do Cuanza",
+   "tipo": "Natureza",
+   "localidade": "Barra do Cuanza",
+   "foto": "/img/barra-cuanza.webp",
+   "legenda": "Rio Cuanza",
+   "descricao": "Onde o rio encontra o mar.",
+   "corpo": "O Cuanza, que dá nome à moeda, chega aqui ao Atlântico. Há mangal e pesca. Foi nesta foz que começou, em 1562, o povoado mais antigo do município.",
+   "lat": -9.3197,
+   "lng": 13.1558,
+   "fonte": "https://pt.wikipedia.org/wiki/Belas_(Angola)",
+   "ordem": 2
+  },
+  {
+   "nome": "Museu Nacional da Escravatura",
+   "tipo": "História",
+   "localidade": "Morro da Cruz",
+   "foto": "",
+   "legenda": "",
+   "descricao": "A memória de quem foi levado.",
+   "corpo": "O museu fica num morro sobre o mar, numa antiga capela ligada ao tráfico de pessoas escravizadas. Guarda objectos e documentos dessa história.\n\nA administração apresenta-o como um dos símbolos do município.",
+   "lat": -9.0,
+   "lng": 13.05,
+   "fonte": "https://www.facebook.com/belas.gov.ao",
+   "ordem": 5
+  },
+  {
+   "nome": "Praia do Km 30",
+   "tipo": "Praia",
+   "localidade": "Estrada Nacional 100",
+   "foto": "/img/praia.webp",
+   "legenda": "Praia do Km 30, Belas",
+   "descricao": "Areal aberto, a sul da cidade.",
+   "corpo": "Areia clara e rochas, com a encosta verde por trás. O mar é forte: tome banho só onde houver outras pessoas.",
+   "lat": -9.1175,
+   "lng": 13.021,
+   "fonte": "",
+   "ordem": 3
+  },
+  {
+   "nome": "Morro dos Veados",
+   "tipo": "Praia",
+   "localidade": "Morro dos Veados",
+   "foto": "/img/morro-veados.webp",
+   "legenda": "Morro dos Veados, Belas",
+   "descricao": "Rochas e mar calmo, a caminho do sul.",
+   "corpo": "Uma baía junto à estrada, com pedra, areia e barcos de pesca.",
+   "lat": -9.0,
+   "lng": 13.07,
+   "fonte": "https://commons.wikimedia.org/wiki/Category:Belas_(Angola)",
+   "ordem": 4
+  }
+ ],
+ "lugares": [],
+ "direcao": [
+  {
+   "cargo": "Administrador Municipal",
+   "nome": "Wilson Jacinto Fernandes Morais",
+   "area": "Administração Municipal",
+   "nota": "Nomeado a 9 de Janeiro de 2025, segundo o Governo Provincial de Luanda.",
+   "ordem": 1
+  },
+  {
+   "cargo": "Director de Tempos Livres, Juventude e Desporto",
+   "nome": "Evandro de Melo",
+   "area": "Juventude",
+   "nota": "Em funções em Novembro de 2026.",
+   "ordem": 2
+  },
+  {
+   "cargo": "Director da Educação",
+   "nome": "Levítico Quiala",
+   "area": "Educação",
+   "nota": "Em funções em Novembro de 2026.",
+   "ordem": 3
+  },
+  {
+   "cargo": "Directora da Acção Social, Família e Igualdade do Género",
+   "nome": "Isabel Ganga",
+   "area": "Acção Social",
+   "nota": "Em funções em Novembro de 2026.",
+   "ordem": 4
+  }
+ ],
+ "espacos": [
+  {
+   "nome": "Campo de jogos da Escola n.º 5019",
+   "tipo": "Desporto",
+   "local": "Ramiros",
+   "lotacao": 30,
+   "abre": "15:00",
+   "fecha": "19:00",
+   "descricao": "Futebol, andebol e basquetebol, depois das aulas e ao fim-de-semana.",
+   "nota": "Horário proposto. A administração confirma-o antes de abrir as reservas.",
+   "foto": "/img/jovem-remate.webp"
+  },
+  {
+   "nome": "Sala de informática da Escola n.º 5019",
+   "tipo": "Estudo e tecnologia",
+   "local": "Ramiros",
+   "lotacao": 20,
+   "abre": "14:00",
+   "fecha": "18:00",
+   "descricao": "Para estudar, fazer o currículo ou dar um curso ao seu grupo.",
+   "nota": "Horário proposto. A administração confirma-o antes de abrir as reservas.",
+   "foto": "/img/formacao.webp"
+  },
+  {
+   "nome": "Biblioteca da Escola n.º 5019",
+   "tipo": "Estudo e tecnologia",
+   "local": "Ramiros",
+   "lotacao": 25,
+   "abre": "09:00",
+   "fecha": "17:00",
+   "descricao": "Para ler, fazer trabalhos e dar explicações.",
+   "nota": "Horário proposto. A administração confirma-o antes de abrir as reservas.",
+   "foto": "/img/escola.webp"
+  }
+ ],
+ "accoes": [
+  {
+   "titulo": "Limpar a praia das Palmeirinhas",
+   "tipo": "Ambiente",
+   "data": "2027-01-16",
+   "hora": "08:00",
+   "horas": 4,
+   "local": "Palmeirinhas",
+   "vagas": 60,
+   "descricao": "Há sacos, luvas e água. Leve chapéu. O lixo é separado e pesado no fim.",
+   "nota": "Acção proposta para o arranque do portal. A data é confirmada pela administração.",
+   "foto": "/img/praia.webp"
+  },
+  {
+   "titulo": "Explicações de Português e Matemática",
+   "tipo": "Educação",
+   "data": "2027-01-23",
+   "hora": "09:00",
+   "horas": 3,
+   "local": "Escola n.º 5019, Ramiros",
+   "vagas": 15,
+   "descricao": "Para quem está na 10.ª classe ou acima e quer ajudar crianças da primária.",
+   "nota": "Acção proposta para o arranque do portal. A data é confirmada pela administração.",
+   "foto": "/img/escola.webp"
+  },
+  {
+   "titulo": "Plantar mangal na foz do Cuanza",
+   "tipo": "Ambiente",
+   "data": "2027-01-30",
+   "hora": "07:30",
+   "horas": 5,
+   "local": "Barra do Cuanza",
+   "vagas": 40,
+   "descricao": "O mangal segura a margem e protege o peixe pequeno. Leve sapatilhas velhas.",
+   "nota": "Acção proposta para o arranque do portal. A data é confirmada pela administração.",
+   "foto": "/img/barra-cuanza.webp"
+  },
+  {
+   "titulo": "Desentupir valas antes da chuva",
+   "tipo": "Bairro",
+   "data": "2027-02-06",
+   "hora": "07:30",
+   "horas": 4,
+   "local": "Zona Verde",
+   "vagas": 50,
+   "descricao": "Com ferramentas e a equipa de limpeza do município.",
+   "nota": "Acção proposta para o arranque do portal. A data é confirmada pela administração.",
+   "foto": "/img/estrada.webp"
+  }
+ ],
+ "inqueritos": [
+  {
+   "pergunta": "O que faz mais falta aos jovens do seu bairro?",
+   "opcoes": "Um curso para arranjar trabalho\nUm campo para jogar\nInternet e computadores\nUm sítio para música e dança\nUma escola com vaga",
+   "activo": 1
+  }
+ ]
+}

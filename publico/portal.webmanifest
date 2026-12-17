@@ -1,0 +1,10 @@
+{
+  "name": "Portal de Belas",
+  "short_name": "Belas",
+  "lang": "pt-AO",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1b2fb4",
+  "icons": [{ "src": "/img/icone-512.png", "sizes": "512x512", "type": "image/png" }]
+}
