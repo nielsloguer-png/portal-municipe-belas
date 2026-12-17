@@ -3,7 +3,7 @@
 :root {
   --tinta: #11141d; --texto: #2a2f3c; --suave: #656c7d; --mata: #1b2fb4; --nevoa: #fff; --linha: #e6e8ee; --branco: #fff;
   --cereja: #1b2fb4; --cereja-2: #14248c; --sol: #e9ecfb; --tom: #f5f6f9; --raio: 16px; --raio-p: 10px;
-  --largura: 1160px; --pb: 3.24; --pg: 6.783; --vao: clamp(1.25rem, 5vw, 3.5rem); --seta: cubic-bezier(.2, .8, .2, 1);
+  --largura: 1160px; --pb: 3.24; --pg: 6.897; --vao: clamp(1.25rem, 5vw, 3.5rem); --seta: cubic-bezier(.2, .8, .2, 1);
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -317,9 +317,9 @@ h1 { font-size: clamp(2.1rem, 4.6vw, 3.4rem); line-height: 1.08; letter-spacing:
 
 /* Cabeçalho */
 #topo { background: rgb(255 255 255 / .92); backdrop-filter: blur(12px); } .rolado #topo { box-shadow: 0 1px 0 var(--linha); } .rolado #topo { background: rgb(255 255 255 / .94); color: var(--tinta); } #topo > .largura { min-height: 4.75rem; }
-.marca { gap: 1rem; } .marca-belas { height: 2.6rem; width: calc(2.6rem * var(--pb)); color: var(--mata); } .marca-governo { height: 1.75rem; width: calc(1.75rem * var(--pg)); padding-left: 1rem; border-left: 1px solid var(--linha); box-sizing: content-box; color: var(--tinta); }
+.marca { gap: 1rem; } .marca-belas { height: 2.6rem; width: calc(2.6rem * var(--pb)); color: var(--mata); } .marca-governo { height: 1.9rem; width: auto; padding-left: 1rem; border-left: 1px solid var(--linha); box-sizing: content-box; color: var(--tinta); }
 .grupo > button { font-size: .98rem; } .grupo > div { box-shadow: 0 16px 40px -18px rgb(17 20 29 / .28), 0 0 0 1px var(--linha); } .entrar { box-shadow: inset 0 0 0 1px #cfd3de; } .entrar:hover { background: var(--tom); color: inherit; }
-#rodape { background: var(--tom); color: var(--suave); } #rodape a { color: var(--suave); } #rodape a:hover { color: var(--tinta); } #rodape b, #rodape nav b { color: var(--tinta); font-weight: 600; } #rodape > .largura:first-child { padding-top: clamp(2.5rem, 5vw, 4rem); } #rodape { margin-top: clamp(1rem, 3vw, 2.5rem); } .rodape-marca { display: grid; gap: 1.1rem; justify-items: start; align-content: start; } .rodape-marca .marca-belas { height: 2.9rem; width: calc(2.9rem * var(--pb)); } .rodape-marca .marca-governo { padding: 0; border: 0; height: 2.1rem; width: calc(2.1rem * var(--pg)); } .rodape-marca .insignia { height: 4rem; width: auto; }
+#rodape { background: var(--tom); color: var(--suave); } #rodape a { color: var(--suave); } #rodape a:hover { color: var(--tinta); } #rodape b, #rodape nav b { color: var(--tinta); font-weight: 600; } #rodape > .largura:first-child { padding-top: clamp(2.5rem, 5vw, 4rem); } #rodape { margin-top: clamp(1rem, 3vw, 2.5rem); } .rodape-marca { display: grid; gap: 1.1rem; justify-items: start; align-content: start; } .rodape-marca .marca-belas { height: 2.9rem; width: calc(2.9rem * var(--pb)); } .rodape-marca .marca-governo { padding: 0; border: 0; height: 2.3rem; width: auto; } .rodape-marca .insignia { height: 4rem; width: auto; }
 .g-marca .marca-belas { color: #fff; height: 2.5rem; width: calc(2.5rem * var(--pb)); }
 
 /* Página com fotografia: primeiro o texto, depois a imagem */

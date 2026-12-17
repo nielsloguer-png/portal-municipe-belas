@@ -4,7 +4,7 @@ import { cartaoNoticia, cartaoSitio, numeros, linhaAgenda } from './inicio.js';
 
 const M = () => estado.municipio;
 export const marcaBelas = html`<svg class="marca-belas" role="img" aria-label="Administração Municipal de Belas" viewBox="0 0 324 100"><use href="/img/belas.svg?2#marca"/></svg>`;
-export const marcaGoverno = html`<svg class="marca-governo" role="img" aria-label="Governo de Angola. Governo Provincial de Luanda" viewBox="0 0 407 60"><use href="/img/belas.svg?2#governo"/></svg>`;
+export const marcaGoverno = html`<img class="marca-governo" src="/img/governo-luanda.webp" srcset="/img/governo-luanda.webp 900w, /img/governo-luanda-2x.webp 1800w" sizes="300px" width="900" height="130" alt="Governo de Angola. Governo Provincial de Luanda, luanda.gov.ao">`;
 /** Título de página simples. */
 export const abertura = (t, p, extra) => html`<div class="abertura"><div class="largura"><h1>${t}</h1>${p && html`<p>${p}</p>`}${extra}</div></div>`;
 /** Título de página com fotografia ou vídeo em fundo. */
